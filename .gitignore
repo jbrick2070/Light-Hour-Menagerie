@@ -1,0 +1,27 @@
+# Dependencies & builds
+node_modules/
+dist/
+target/
+*.tsbuildinfo
+
+# Local AI weights & sidecar binaries (never commit!)
+*.gguf
+*.ggml
+*.safetensors
+*.onnx
+*.onnx.data
+*.ckpt
+*.pt
+*.pth
+*.bin
+models/
+binaries/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.env
+.env.local
